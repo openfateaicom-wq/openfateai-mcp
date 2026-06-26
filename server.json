@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.openfateaicom-wq/openfateai-mcp",
+  "title": "OpenFateAI Assistant MCP",
+  "description": "Local MCP tools for decisions, reflection, action plans, and digital report outlines.",
+  "repository": {
+    "url": "https://github.com/openfateaicom-wq/openfateai-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "openfateai-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

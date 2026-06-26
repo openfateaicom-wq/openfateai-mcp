@@ -1,0 +1,10 @@
+.git
+.github
+dist
+node_modules
+release
+*.tgz
+.DS_Store
+.env
+.env.*
+

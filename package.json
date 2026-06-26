@@ -1,0 +1,69 @@
+{
+  "name": "openfateai-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.openfateaicom-wq/openfateai-mcp",
+  "description": "A local MCP server for structured decisions, guided reflection, action plans, and digital report outlines.",
+  "type": "module",
+  "bin": {
+    "openfateai-mcp": "dist/stdio.js"
+  },
+  "main": "./dist/mcp.js",
+  "types": "./dist/mcp.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/mcp.d.ts",
+      "default": "./dist/mcp.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "server.json",
+    "glama.json",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc && chmod +x dist/stdio.js",
+    "dev": "tsx src/stdio.ts",
+    "smoke": "npm run build && node --import tsx tests/smoke-stdio.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-assistant",
+    "decision-support",
+    "reflection",
+    "action-planning",
+    "digital-reports",
+    "agent-skills"
+  ],
+  "author": {
+    "name": "OpenFateAI Engineering",
+    "email": "openfateai.com@gmail.com",
+    "url": "https://openfateai.com"
+  },
+  "homepage": "https://openfateai.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openfateaicom-wq/openfateai-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/openfateaicom-wq/openfateai-mcp/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+
